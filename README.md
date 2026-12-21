@@ -50,9 +50,9 @@ Designed to mount as a standard **USB-C Mass Storage drive** for drag-and-drop p
 | Legion 3D Printing | 3D printed | 1 | 10.00 | 10.00 | | Legion | Grant | |
 | Waveshare Bare 3.6inch E Ink Spectra 6 (E6) Full color E-Paper Display, 600×400 Pixels, SPI Communication | Part | 1 | 33.00 | 33.00 | [Waveshare](https://www.waveshare.com/3.6inch-e-paper-hat-plus-e.htm?sku=32651) | Waveshare | Grant | |
 | Waveshare Shipping Fee | Shipping | 1 | 10.00 | 10.00 | | Waveshare | Grant | |
-| Xiao ESP32 S3 Plus | Part | 1 | 7.90 | 7.90 | [AliExpress](https://aliexpress.com) | AliExpress | Grant | |
-| 16x 3x1mm Neodynium Magnet | Part | 1 | 1.40 | 1.40 | [AliExpress](https://aliexpress.com) | AliExpress | Grant | |
-| 3.7V 303562 650mah Lipo Battery | Part | 1 | 5.00 | 5.00 | [AliExpress](https://aliexpress.com) | AliExpress | Paying myself | |
+| Xiao ESP32 S3 Plus | Part | 1 | 7.90 | 7.90 | [AliExpress](https://www.aliexpress.com/item/1005011863111713.html) | AliExpress | Grant | |
+| 16x 3x1mm Neodynium Magnet | Part | 1 | 1.40 | 1.40 | [AliExpress](https://www.aliexpress.com/item/1005012007043209.html) | AliExpress | Grant | |
+| 3.7V 303562 650mah Lipo Battery | Part | 1 | 5.00 | 5.00 | [AliExpress](https://www.aliexpress.com/item/1005013081811626.html) | AliExpress | Paying myself | |
 | **Total** | | | | **117.9908** | | | | |
 | **Grant total** | | | | **112.9908** | | | | |
 
@@ -159,4 +159,23 @@ Keep up to 10 `.EPD` files in the drive root. Names are sorted alphabetically; e
 5. Disconnect USB-C and power the frame from the LiPo battery.
 
 On battery power, the XIAO reads the next `.EPD` file, refreshes the display, gates off the e-paper power rail, and sleeps for 12 hours. Pressing `SW1` wakes the frame and advances to the next image immediately.
+
+## Cad Design
+
+[Onshape](https://cad.onshape.com/documents/ebcf4cb31520467269dc91ac/w/fb70aaa755e6a3399f8ecfb3/e/3b2296f2b8d2df9e19b1b2b8?renderMode=0&uiState=6b28e6109edc1918a734fda0)
+
+## Schematics
+<img width="917" height="411" alt="image" src="https://github.com/user-attachments/assets/5ea4de34-85c4-4bb4-af60-18ce6e5a6491" />
+
+## PCB Design
+<img width="636" height="475" alt="image" src="https://github.com/user-attachments/assets/233de192-6724-4838-ac11-1dd6e87665da" />
+
+<img width="760" height="619" alt="image" src="https://github.com/user-attachments/assets/b391886c-0195-4b27-b589-3f8b9c798560" />
+
+## Enclosure
+
+<img width="677" height="517" alt="image" src="https://github.com/user-attachments/assets/02535c54-94b1-4869-8a7e-2fe3b7f77b1d" />
+
+<img width="738" height="480" alt="image" src="https://github.com/user-attachments/assets/2f815694-023f-4411-bdac-b8880596b878" />
+
 
