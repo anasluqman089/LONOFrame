@@ -16,6 +16,47 @@ Designed to mount as a standard **USB-C Mass Storage drive** for drag-and-drop p
 
 ---
 
+## BOM
+
+
+| Part | Type | Quantity | Unit price (USD) | Line total (USD) | Link | Vendor | Funding | Notes |
+| :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
+| CL21A475KAQNNNE 4.7uF 25V | Part | 3 | 0.0196 | 0.0588 | [LCSC](https://www.lcsc.com/product-detail/C1779.html?s_z=n_q_CL21A475KAQNNNE) | LCSC | Grant | |
+| CL31A107MQHNNNE 100uF 6.3V | Part | 1 | 0.0789 | 0.0789 | [LCSC](https://www.lcsc.com/product-detail/C15008.html?s_z=n_q_CL31A107MQHNNNE) | LCSC | Grant | |
+| CL10B474KA8NNNC 470nF 25V | Part | 2 | 0.084 | 0.168 | [LCSC](https://www.lcsc.com/product-detail/C1623.html?s_z=n_q_CL10B474KA8NNNC%2520) | LCSC | Grant | |
+| CL21A106KAYNNNE 10uF 25V | Part | 10 | 0.0222 | 0.222 | [LCSC](https://www.lcsc.com/product-detail/C15850.html?s_z=n_q_CL21A106KAYNNNE) | LCSC | Grant | |
+| CL10A105KB8NNNC 1uF 50V | Part | 6 | 0.0087 | 0.0522 | [LCSC](https://www.lcsc.com/product-detail/C15849.html?s_z=n_q_CL10A105KB8NNNC) | LCSC | Grant | |
+| CL10A225KO8NNNC 2.2uF 16V | Part | 1 | 0.0089 | 0.0089 | [LCSC](https://www.lcsc.com/product-detail/C23630.html?s_z=n_q_CL10A225KO8NNNC) | LCSC | Grant | |
+| CC0603KRX7R9BB104 100nF 50V | Part | 2 | 0.0045 | 0.009 | [LCSC](https://www.lcsc.com/product-detail/C14663.html?s_z=n_q_CC0603KRX7R9BB104) | LCSC | Grant | |
+| MBR0530 | Part | 4 | 0.0203 | 0.0812 | [LCSC](https://www.lcsc.com/product-detail/C5204746.html?s_z=n_q_MBR0530) | LCSC | Grant | |
+| FPC-05FB-50PH20 | Part | 1 | 0.3432 | 0.3432 | [LCSC](https://www.lcsc.com/product-detail/C2856838.html?s_z=n_q_FPC-05FB-50PH20) | LCSC | Grant | |
+| XY-S2B-PH-SM4-TB | Part | 1 | 0.0472 | 0.0472 | [LCSC](https://www.lcsc.com/product-detail/C54582899.html?s_z=n_q_XY-S2B-PH-SM4-TB) | LCSC | Grant | |
+| CD43-100M 10uH 1.15A | Part | 2 | 0.022 | 0.044 | [LCSC](https://www.lcsc.com/product-detail/C18734467.html?s_z=n_q_CD43-100M) | LCSC | Grant | |
+| BLM18PG121SN1D | Part | 2 | 0.0153 | 0.0306 | [LCSC](https://www.lcsc.com/product-detail/C14709.html?s_z=n_q_BLM18PG121SN1D) | LCSC | Grant | |
+| AO3400A | Part | 1 | 0.078 | 0.078 | [LCSC](https://www.lcsc.com/product-detail/C20917.html?s_z=n_q_AO3400A) | LCSC | Grant | |
+| AO3401A | Part | 2 | 0.0795 | 0.159 | [LCSC](https://www.lcsc.com/product-detail/C15127.html?s_z=n_q_AO3401A) | LCSC | Grant | |
+| S8050 | Part | 1 | 0.0079 | 0.0079 | [LCSC](https://www.lcsc.com/product-detail/C916390.html?s_z=n_q_x_S8050) | LCSC | Grant | |
+| 0603WAF200LT5E 0.2R | Part | 2 | 0.0039 | 0.0078 | [LCSC](https://www.lcsc.com/product-detail/C79773.html?s_z=n_q_0603WAF200LT5E) | LCSC | Grant | |
+| 0603WAF1004T5E 1M | Part | 3 | 0.0016 | 0.0048 | [LCSC](https://www.lcsc.com/product-detail/C22935.html?s_z=n_q_0603WAF1004T5E) | LCSC | Grant | |
+| 0603WAF1002T5E 10k | Part | 1 | 0.0017 | 0.0017 | [LCSC](https://www.lcsc.com/product-detail/C25804.html?s_z=n_q_0603WAF1002T5E) | LCSC | Grant | |
+| 0603WAF1003T5E 100k | Part | 1 | 0.002 | 0.002 | [LCSC](https://www.lcsc.com/product-detail/C25803.html?s_z=n_q_0603WAF1003T5E) | LCSC | Grant | |
+| 0603WAF0000T5E 0R | Part | 5 | 0.002 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C21189.html?s_z=n_q_0603WAF0000T5E%2520) | LCSC | Grant | |
+| 0603WAF4702T5E 47k | Part | 2 | 0.0034 | 0.0068 | [LCSC](https://www.lcsc.com/product-detail/C25819.html?s_z=n_q_0603WAF4702T5E) | LCSC | Grant | |
+| 0603WAF8202T5E 82k | Part | 1 | 0.0022 | 0.0022 | [LCSC](https://www.lcsc.com/product-detail/C23254.html?s_z=n_q_0603WAF8202T5E) | LCSC | Grant | |
+| B3U-3000P | Part | 2 | 0.3733 | 0.7466 | [LCSC](https://www.lcsc.com/product-detail/C963349.html?s_z=n_q_B3U-3000P) | LCSC | Grant | |
+| JLCPCB 2-layer PCB | PCB | 1 | 4.00 | 4.00 | | JLCPCB | Grant | |
+| JLCPCB PCB Assembly Services | PCB | 1 | 35.12 | 35.12 | | JLCPCB | Grant | |
+| JLCPCB Shipping Fee | Shipping | 1 | 9.40 | 9.40 | | JLCPCB | Grant | |
+| Legion 3D Printing | 3D printed | 1 | 10.00 | 10.00 | | Legion | Grant | |
+| Waveshare Bare 3.6inch E Ink Spectra 6 (E6) Full color E-Paper Display, 600×400 Pixels, SPI Communication | Part | 1 | 33.00 | 33.00 | [Waveshare](https://www.waveshare.com/3.6inch-e-paper-hat-plus-e.htm?sku=32651) | Waveshare | Grant | |
+| Waveshare Shipping Fee | Shipping | 1 | 10.00 | 10.00 | | Waveshare | Grant | |
+| Xiao ESP32 S3 Plus | Part | 1 | 7.90 | 7.90 | [AliExpress](https://aliexpress.com) | AliExpress | Grant | |
+| 16x 3x1mm Neodynium Magnet | Part | 1 | 1.40 | 1.40 | [AliExpress](https://aliexpress.com) | AliExpress | Grant | |
+| 3.7V 303562 650mah Lipo Battery | Part | 1 | 5.00 | 5.00 | [AliExpress](https://aliexpress.com) | AliExpress | Paying myself | |
+| **Total** | | | | **117.9908** | | | | |
+| **Grant total** | | | | **112.9908** | | | | |
+
+---
 ## Hardware Architecture & Pinout
 
 ### XIAO ESP32-S3 Plus Pin Mapping
@@ -60,4 +101,62 @@ Designed to mount as a standard **USB-C Mass Storage drive** for drag-and-drop p
   3. Reads the next pre-dithered `600 × 400` 6-color bitmap from flash (tracking index in RTC memory).
   4. Refreshes the Spectra 6 panel via SPI (`SCK=D5`, `MOSI=D6`, `CS=D4`, `DC=D3`, `RST=D1`, `BUSY=D2`).
   5. Sets `PWR` (`D0`) `LOW` and enters deep sleep for `43,200` seconds (12 hours).
+
+---
+
+## Firmware Upload
+
+### Arduino IDE setup
+
+1. Install **Arduino IDE 2.x**.
+2. Add the Espressif boards package:
+   - Open **File > Preferences**.
+   - Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json` to **Additional boards manager URLs**.
+   - Open **Tools > Board > Boards Manager**, search for **esp32**, and install **esp32 by Espressif Systems** (version 3.x or newer).
+3. Select **Tools > Board > ESP32 Arduino > XIAO_ESP32S3_PLUS**.
+4. Select these board options:
+   - **USB Mode: USB-OTG (TinyUSB)** or **TinyUSB**.
+   - **USB CDC On Boot: Disabled**.
+   - **Partition Scheme: 16M Flash (2MB APP/12.5MB FATFS)**.
+   - **Flash Size: 16MB**.
+   - **PSRAM: OPI PSRAM**, if exposed by the installed board package.
+
+### First upload
+
+1. Connect the frame to a computer with a data-capable USB-C cable.
+2. Hold the reset button if the board is not detected, then select the ESP32-S3 serial port under **Tools > Port**.
+3. Click **Upload**. Arduino IDE may reset the XIAO to enter bootloader mode.
+4. Open **Tools > Serial Monitor** at `115200` baud to verify startup.
+
+The custom partition table reserves two OTA app slots and an `ffat` partition for image storage. The first battery boot and the first host format are used to prepare the FAT volume.
+
+### Prepare images
+
+The firmware reads packed E6 data files with the `.EPD` extension:
+
+- Resolution: exactly `400 × 600` pixels
+- Packed format: 2 pixels per byte
+- Data size: exactly `120,000` bytes
+- Pixel values:
+  - `0x0` black
+  - `0x1` white
+  - `0x2` yellow
+  - `0x3` red
+  - `0x5` blue
+  - `0x6` green
+- The high nibble contains the first pixel and the low nibble contains the second pixel.
+
+For example, `0x01 0x23 0x56` stores white/black, yellow/red, and blue/green pairs.
+
+Keep up to 10 `.EPD` files in the drive root. Names are sorted alphabetically; each 12-hour wake or `SW1` press advances to the next image.
+
+### Upload photos
+
+1. Connect USB-C while the frame is awake or in deep sleep.
+2. Wait for `LonoFrame` to appear as a removable drive.
+3. Copy up to 10 `.EPD` files to the drive root.
+4. Safely eject or unmount the drive before disconnecting.
+5. Disconnect USB-C and power the frame from the LiPo battery.
+
+On battery power, the XIAO reads the next `.EPD` file, refreshes the display, gates off the e-paper power rail, and sleeps for 12 hours. Pressing `SW1` wakes the frame and advances to the next image immediately.
 
